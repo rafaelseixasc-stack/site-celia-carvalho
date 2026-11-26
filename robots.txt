@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://celiacarvalhopsi.com.br/sitemap.xml
