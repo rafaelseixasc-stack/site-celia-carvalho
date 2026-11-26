@@ -160,6 +160,13 @@ section { padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
 .demandas ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
 .demandas li { border: 1px solid var(--bege-3); background: var(--bege); padding: .5rem 1.1rem; border-radius: 999px; font-size: .84rem; }
 
+.destaque-teen { margin-top: 1.3rem; display: grid; grid-template-columns: .9fr 1.1fr; gap: 1.5rem 3rem; align-items: center; background: var(--verde); color: rgba(246,241,233,.85); border-radius: var(--raio); padding: clamp(1.8rem, 4vw, 2.8rem); }
+.destaque-teen .selo { color: var(--ouro); margin-bottom: .7rem; }
+.destaque-teen h3 { color: var(--bege); font-size: clamp(1.5rem, 2.6vw, 1.9rem); margin: 0; }
+.destaque-teen p:not(.selo) { font-size: .93rem; }
+.destaque-teen .link-seta { color: var(--ouro); }
+@media (max-width: 900px) { .destaque-teen { grid-template-columns: 1fr; } }
+
 /* Abordagens */
 .abordagens__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 .abordagem { background: var(--creme); padding: clamp(2rem, 4vw, 3rem); border-radius: var(--raio); position: relative; overflow: hidden; }
