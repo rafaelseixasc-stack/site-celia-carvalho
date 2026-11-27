@@ -115,9 +115,26 @@ section { padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
 .metodo h2 { color: var(--bege); }
 .metodo h2 em { color: var(--ouro); }
 .metodo__texto > p { font-size: 1.06rem; max-width: 36rem; }
-.metodo__pontos { list-style: none; padding: 0; margin: 2rem 0 2.4rem; display: grid; gap: 1rem; }
-.metodo__pontos li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(215,180,113,.2); font-size: .95rem; }
-.metodo__pontos span { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ouro); padding-top: .25rem; }
+.metodo__texto > .metodo__lema { font-family: var(--serif); font-style: italic; font-size: clamp(1.35rem, 2.4vw, 1.7rem); color: var(--ouro); line-height: 1.3; margin: -.4rem 0 1.4rem; }
+.metodo__palavras { font-size: .72rem !important; letter-spacing: .24em; text-transform: uppercase; color: var(--ouro); margin-top: 1.8rem; }
+.etapas { margin-top: clamp(3.5rem, 7vw, 5.5rem); position: relative; z-index: 1; }
+.etapas__titulo, .diferencial h3 { color: var(--bege); text-align: center; font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 .6rem; }
+.etapas__intro { text-align: center; max-width: 34rem; margin: 0 auto 2.6rem; font-size: .98rem; }
+.etapas__lista { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.1rem; }
+.etapas__lista > li { border: 1px solid rgba(215,180,113,.25); border-radius: 6px; padding: 1.5rem 1.25rem; background: rgba(255,255,255,.025); }
+.etapas__num { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--ouro); color: var(--ouro); font: 400 1rem var(--sans); margin-bottom: 1rem; }
+.etapas__lista h4 { font-family: var(--serif); font-weight: 600; font-size: 1.22rem; line-height: 1.25; color: var(--bege); margin: 0 0 .7rem; }
+.etapas__lista h4 small { display: block; font: 500 .66rem var(--sans); letter-spacing: .2em; color: var(--ouro); margin-top: .35rem; }
+.etapas__lista p { font-size: .88rem; line-height: 1.6; margin: 0 0 .6rem; }
+.etapas__crencas { list-style: none; padding: 0; margin: 0 0 .7rem; display: grid; gap: .3rem; }
+.etapas__crencas li { font-family: var(--serif); font-style: italic; font-size: 1rem; color: rgba(246,241,233,.95); }
+.diferencial { position: relative; z-index: 1; margin: clamp(3.5rem, 7vw, 5rem) auto 0; max-width: 52rem; text-align: center; }
+.diferencial__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 1.8rem 0; text-align: left; }
+.diferencial__grid div { border-top: 1px solid var(--ouro); padding-top: 1rem; }
+.diferencial__grid span { font: 500 .75rem var(--sans); letter-spacing: .22em; color: var(--ouro); }
+.diferencial__grid p { margin: .5rem 0 0; font-size: .95rem; }
+.diferencial__fecho { font-size: 1rem; margin: 0 auto 2.2rem; max-width: 44rem; }
+.abordagens .cabeca > p:not(.selo) { color: var(--grafite-2); margin-top: 1rem; }
 
 /* Sobre */
 .sobre__grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
@@ -238,6 +255,10 @@ section { padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
 .ebook__acoes { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.5rem; }
 .ebook__meta { font-size: .75rem; letter-spacing: .16em; text-transform: uppercase; color: var(--grafite-2); }
 .ebook__nota { font-size: .78rem; font-style: italic; color: var(--grafite-2); margin: 1.6rem 0 0; }
+@media (max-width: 1080px) {
+  .etapas__lista { grid-template-columns: repeat(2, 1fr); }
+  .etapas__lista > li:last-child { grid-column: 1 / -1; }
+}
 @media (max-width: 900px) {
   .ebook__grid { grid-template-columns: 1fr; }
   .ebook__capa { width: min(230px, 65%); }
@@ -281,8 +302,8 @@ section { padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
   .marca__nome { font-size: .82rem; letter-spacing: .2em; }
   .numeros dt { font-size: 2rem; }
   .metodo::after { inset: .7rem; }
-  .metodo__pontos li { grid-template-columns: 1fr; gap: .2rem; }
-  .contato__lista li { grid-template-columns: 1fr; gap: .1rem; }
+  .etapas__lista, .diferencial__grid { grid-template-columns: 1fr; }
+    .contato__lista li { grid-template-columns: 1fr; gap: .1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
